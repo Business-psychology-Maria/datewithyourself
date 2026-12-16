@@ -48,6 +48,18 @@
  .rv-brain-board>div{aspect-ratio:.81}
  .rv-group img{aspect-ratio:1.14;object-position:center 75%}
 }
+.spread .rv-date-label{margin-bottom:clamp(8px,2.4vw,25px)}
+.spread .rv-date-label::before,.spread .rv-date-label::after{content:"✦";font-size:.7em;margin-inline:.65em;color:#e0aaa0}
+.spread.past-cover .rv-date-label::before,.spread.past-cover .rv-date-label::after{color:var(--wine)}
+.spread h2.rv-date-heading{max-width:none;line-height:1.04;font-size:clamp(2rem,7.5vw,7.15rem);text-wrap:balance}
+.rv-date-heading span,.rv-meeting-title span{display:block;font:600 clamp(.91rem,2.45vw,1.55rem)/1.35 var(--display);letter-spacing:.13em;text-transform:uppercase;margin-top:clamp(.65rem,2vw,1.12rem)}
+.rv-date-heading span{color:#ffded2;text-shadow:0 2px 12px #231415}
+.past-cover .rv-date-heading span{color:var(--wine);text-shadow:none}
+.rv-meeting-title span{font-size:.82rem;color:var(--wine);margin-top:.45rem}
+.rv-board .rv-year.rv-year--wine{background:#49191b;color:#fff4e7}
+.rv-year>span.rv-dec-stamp{font:italic clamp(.95rem,2.9vw,1.85rem)/1.1 var(--serif);text-transform:none;letter-spacing:0;border-bottom:1px solid #fff4e76e;padding-bottom:.12em}
+.rv-becoming{margin:clamp(13px,3vw,24px) auto;width:min(100%,390px);background:#391617}
+.rv-becoming img{display:block;width:100%;height:auto;aspect-ratio:1.9;object-fit:cover;object-position:center 48%}
 </style>
 </head><body>
 <a class="skip" href="#main">К содержанию</a><div class="progress" aria-hidden="true"></div>
@@ -71,7 +83,6 @@
 <p class="lead">В конце года мы обычно спрашиваем себя: «Что получилось?» Ставим галочки, вспоминаем события и пишем очередной список целей. А до вопроса «Кто я сейчас и чего хочу именно я?» часто так и не доходим.</p>
 <p>Мы годами пытаемся изменить цифры, ситуации и обстоятельства. Но за многими результатами стоят привычные способы думать, выбирать и действовать. Прежде чем планировать следующий год, важно сонастроиться с собой: понять, что для вас уже изменилось, чего вам сейчас хочется и на что вы готовы опереться.</p>
 <p><strong>Date With Yourself</strong> — глубокая психологическая практика, которая помогает переместить фокус в себя и заложить крепкий фундамент 2027 года.</p>
-<figure class="photo-inline rv-december"><img src="assets/december-card.jpg" width="736" height="736" alt="December" loading="lazy" decoding="async"></figure>
 <div class="reasons-section"><p class="eyebrow">Перед тем как планировать</p><h2>Почему цели <i>не реализуются?</i></h2><ol class="reasons">
       <li><div><h3>Цель больше вам не созвучна</h3><p>Когда-то вы этого хотели, но с тех пор изменились. Цель осталась в списке по привычке.</p></div></li>
       <li><div><h3>Часть вас всё ещё в прошлом</h3><p>Что-то важное осталось незавершённым, и к этому по-прежнему возвращается ваше внимание.</p></div></li>
@@ -106,14 +117,14 @@
 </section>
 
 <article class="chapter" aria-labelledby="past-title">
-<header class="spread past-cover" id="past"><img class="spread-photo" src="assets/past.webp" width="995" height="1550" alt="" loading="lazy" decoding="async"><div class="spread-copy"><p class="eyebrow">Свидание 01 · Прошлое</p><h2><span id="past-title">С собой из прошлого</span></h2><p class="spread-sub">Вместить пройденный путь и отпустить груз прошлого.</p></div></header>
+<header class="spread past-cover" id="past"><img class="spread-photo" src="assets/past.webp" width="995" height="1550" alt="" loading="lazy" decoding="async"><div class="spread-copy"><p class="eyebrow rv-date-label">Свидание 1</p><h2 id="past-title" class="rv-date-heading">Свидание с собой <span>из прошлого</span></h2><p class="spread-sub">Вместить пройденный путь и отпустить груз прошлого.</p></div></header>
 <div class="reading section">
 <p class="eyebrow">Практика 01</p><h3>Аудит <i>личности</i></h3>
 <p>Откройте фотоплёнку и пройдитесь по 2026 году. Вспомните, что происходило в кадре и за ним. Вместо привычного «Какие события были главными?» спросите: <strong>«Что я прожил(а) в 2026-м и как этот опыт меня изменил?»</strong></p>
 <blockquote>Важно не только, какие планы удалось реализовать, но и как этот путь изменил меня.</blockquote>
 <figure class="rv-board rv-board--past" aria-label="Коллаж «Вместить 2026»">
  <div class="rv-portrait"><img src="assets/winter-reading.jpg" width="1080" height="1350" alt="Мужчина листает книгу за чашкой кофе" loading="lazy" decoding="async"></div>
- <div class="rv-year"><span>Вместить пройденный путь</span><strong>2026</strong><small>За что я себе благодарен или благодарна?</small></div>
+ <div class="rv-year rv-year--wine"><span class="rv-dec-stamp" lang="en">December</span><strong>2026</strong><small>За что я себе благодарен или благодарна?</small></div>
  <div class="rv-hands"><img src="assets/winter-writing.webp" width="700" height="700" alt="Мужская рука пишет в блокноте" loading="lazy" decoding="async"></div>
 </figure>
 <dl class="qa past-qa"><div><dt>Что я прожил(а)?</dt><dd>Как я чувствовал(а) себя в разных обстоятельствах 2026 года? Какие состояния и роли запомнились больше всего?</dd></div><div><dt>Что во мне открылось?</dt><dd>Что нового я узнал(а) о себе в этом году? Какие свои стороны начал(а) замечать?</dd></div><div><dt>На что я уже могу опереться?</dt><dd>Какие мои качества стали сильнее? Что стало возможным именно благодаря им?</dd></div><div><dt>Что мне пока не удалось отпустить?</dt><dd>К каким моментам я возвращаюсь? За что всё ещё виню себя? Какие истории повторяются и что они говорят обо мне?</dd></div><div><dt>Чему меня научил этот год?</dt><dd>Что мне помогло справиться и какой опыт я забираю с собой?</dd></div><div><dt>Что я оставляю?</dt><dd>Что во мне уже изменилось? С какой версией себя я прощаюсь?</dd></div></dl>
@@ -125,20 +136,21 @@
 </div></article>
 
 <article class="chapter" aria-labelledby="future-title">
-<header class="spread future-cover" id="future"><img class="spread-photo" src="assets/future.webp" width="1190" height="1000" alt="" loading="lazy" decoding="async"><div class="spread-copy"><p class="eyebrow">Свидание 02 · Будущее</p><h2><span id="future-title">С собой из будущего</span></h2><p class="spread-sub">Создать архитектуру личности</p></div></header>
+<header class="spread future-cover" id="future"><img class="spread-photo" src="assets/future.webp" width="1190" height="1000" alt="" loading="lazy" decoding="async"><div class="spread-copy"><p class="eyebrow rv-date-label">Свидание 2</p><h2 id="future-title" class="rv-date-heading">Свидание с собой <span>из будущего</span></h2><p class="spread-sub">Создать архитектуру личности</p></div></header>
 <div class="reading section">
 <p class="eyebrow">Практика 02</p><h3>Представьте <i>себя через год</i></h3>
 <p>Начните с конечной точки: то, о чём вы мечтаете сегодня, уже стало частью обычной жизни. Представьте своё альтер эго и на минуту отложите вопрос «Как я этого добьюсь?». Сначала посмотрите, <strong>как вы живёте и кем себя ощущаете, когда эта жизнь уже ваша.</strong></p>
 <figure class="rv-board rv-board--future" aria-label="Коллаж «Архитектура 2027 года»">
  <div class="rv-portrait"><svg class="rv-crop" viewBox="22 18 481 635" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Женщина в светлом свитере за столом"><image href="assets/editorial-references.jpg" width="897" height="1280"/></svg></div>
- <div class="rv-year"><span>Архитектура года</span><strong>2027</strong><small lang="en">A New Era of Me</small></div>
+ <div class="rv-year"><span class="rv-dec-stamp" lang="en">December</span><strong>2027</strong><small lang="en">A New Era of Me</small></div>
  <div class="rv-hands"><svg class="rv-crop" viewBox="525 22 346 629" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Женская рука пишет в ежедневнике"><image href="assets/editorial-references.jpg" width="897" height="1280"/></svg></div>
 </figure>
+<figure class="rv-becoming"><img src="assets/becoming-her-him.webp" width="720" height="1080" alt="Becoming HER / HIM" loading="lazy" decoding="async"></figure>
 <div class="grid-section"><p class="eyebrow">Вопросы к себе</p><h4>Архитектура <i>личности</i></h4><dl class="qa matrix matrix--future"><div><dt>Альтер эго</dt><dd>Чем я через год отличаюсь от себя сейчас? Какую сторону себя больше не скрываю, а показываю людям?</dd></div><div><dt>Зона гениальности</dt><dd>Что у меня получается особенно хорошо? Что меня по-настоящему влечёт и от чего у меня мурашки?</dd></div><div><dt>Внутреннее разрешение</dt><dd>В чём я признаюсь себе? Что наконец разрешаю себе делать или проявлять?</dd></div><div><dt>Внутренняя норма</dt><dd>Что для меня стало нормой? Что больше не нужно себе доказывать?</dd></div><div><dt>Состояние</dt><dd>Какое состояние для меня стало привычным? Как я ощущаю себя в работе и за её пределами?</dd></div><div><dt>Качества</dt><dd>Какие качества помогают мне жить так, как я хочу?</dd></div><div><dt>Навыки</dt><dd>Какие навыки открыли мне путь к этой жизни?</dd></div><div><dt>Убеждения</dt><dd>Во что я верю? На какие убеждения опираюсь, когда принимаю решения?</dd></div><div><dt>Мой день</dt><dd>Как я выгляжу? Из чего складывается день? Кто и что меня окружает?</dd></div><div><dt>Архитектура 2027 года</dt><dd>Какие воспоминания из будущего мне созвучны и вызывают азарт и внутренний трепет? Какие у меня приоритеты? На что я делаю ставку?</dd></div></dl></div>
 </div></article>
 
 <article class="chapter" aria-labelledby="present-title">
-<header class="spread present-cover" id="present"><img class="spread-photo" src="assets/present.webp" width="1190" height="1000" alt="" loading="lazy" decoding="async"><div class="spread-copy"><p class="eyebrow">Свидание 03 · Настоящее</p><h2><span id="present-title">С собой в настоящем</span></h2><p class="spread-sub">Психическая калибровка</p></div></header>
+<header class="spread present-cover" id="present"><img class="spread-photo" src="assets/present.webp" width="1190" height="1000" alt="" loading="lazy" decoding="async"><div class="spread-copy"><p class="eyebrow rv-date-label">Свидание 3</p><h2 id="present-title" class="rv-date-heading">Свидание с собой <span>в настоящем</span></h2><p class="spread-sub">Психическая калибровка</p></div></header>
 <div class="reading section">
 <p class="eyebrow">Практика 03</p><h3>Где я <i>спорю с собой?</i></h3>
 <p>Первые два свидания помогают вместить пройденный путь и увидеть, куда вы хотите двигаться. Но даже когда направление ясно, можно снова оказаться на прежнем месте. На третьем свидании мы смотрим, <strong>что именно сдерживает вас сейчас</strong>: какие реакции повторяются и что для вас поставлено на карту, если перемены действительно произойдут.</p>
@@ -183,9 +195,9 @@
 <p>Must-visit для тех, кто хочет <strong>создать фундамент лучшего 2027 года</strong> и выйти в ощущение благодарности, спокойствия и гордости, оставив в 2026-м всё, что себя отжило.</p>
 <figure class="closing-portrait" style="aspect-ratio:706 / 1060;overflow:hidden"><img src="assets/maria-speaking.jpg" width="706" height="1536" alt="Мария Максимова выступает с микрофоном" loading="lazy" decoding="async" style="display:block;max-height:none;transform:translateY(-15.5%)"></figure>
 <div class="meeting-notes">
- <article><p class="eyebrow">Встреча 01</p><h3>С собой из прошлого</h3><p>Подведём итоги, присвоим свой опыт и отпустим то, что больше не нужно нести дальше.</p></article>
- <article><p class="eyebrow">Встреча 02</p><h3>С собой из будущего</h3><p>Поймём, каким вы хотите видеть свой 2027 год и на какие качества и ценности сможете опереться.</p></article>
- <article><p class="eyebrow">Встреча 03</p><h3>С собой в настоящем</h3><p>Разберём, какие привычные реакции помогают двигаться вперёд, а какие удерживают на месте.</p></article>
+ <article><p class="eyebrow">Свидание 1</p><h3 class="rv-meeting-title">Свидание с собой <span>из прошлого</span></h3><p>Подведём итоги, присвоим свой опыт и отпустим то, что больше не нужно нести дальше.</p></article>
+ <article><p class="eyebrow">Свидание 2</p><h3 class="rv-meeting-title">Свидание с собой <span>из будущего</span></h3><p>Поймём, каким вы хотите видеть свой 2027 год и на какие качества и ценности сможете опереться.</p></article>
+ <article><p class="eyebrow">Свидание 3</p><h3 class="rv-meeting-title">Свидание с собой <span>в настоящем</span></h3><p>Разберём, какие привычные реакции помогают двигаться вперёд, а какие удерживают на месте.</p></article>
 </div>
 <blockquote>Масштаб личности определяет масштаб бизнеса и качество жизни, которое становится нормой.</blockquote>
 <p><strong>Чем эти встречи отличаются от обычного подведения итогов?</strong> Мы не останавливаемся на прошлом и образе будущего. На третьей встрече разбираем психологические барьеры, из-за которых можно ясно видеть цель и всё равно к ней не двигаться.</p>
