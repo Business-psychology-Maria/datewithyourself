@@ -67,6 +67,25 @@
 .rv-brain-board .rv-brain-photo{background:#b4ad9e}
 .rv-brain-board .rv-brain-photo img{object-fit:contain}
 .rv-delta-caption{grid-column:1/-1;color:var(--wine);font:italic clamp(.95rem,2.4vw,1.3rem)/1.35 var(--serif);text-align:center;border-block:1px solid var(--line);padding:.65rem .5rem;text-wrap:balance}
+
+/* Winter guide: balanced image compositions */
+.rv-board--past{grid-template-rows:minmax(0,1fr);grid-template-columns:repeat(2,minmax(0,1fr));aspect-ratio:1.55}
+.rv-board--past .rv-portrait{grid-row:auto}
+.rv-board--past .rv-2026{background:#360d0d}
+@media(max-width:500px){.rv-board--past{aspect-ratio:1.12}}
+.rv-board--past .rv-2026 img{object-position:center}
+.rv-gratitude-single{width:min(82%,370px);margin:clamp(22px,5vw,36px) auto}
+.rv-gratitude-single img{display:block;width:100%;height:auto}
+.rv-board--future{grid-template-rows:minmax(0,1fr);grid-template-columns:repeat(2,minmax(0,1fr));aspect-ratio:1.55;margin-bottom:0}
+.rv-board--future .rv-portrait{grid-row:auto}
+.rv-future-card{width:min(100%,390px);min-height:clamp(136px,24vw,200px);padding:16px;margin:clamp(8px,2vw,18px) auto clamp(28px,6vw,48px);background:#4b151a;color:#fff4e7;text-align:center;display:grid;align-content:center;justify-items:center;gap:.22rem}
+.rv-future-card span{font:italic clamp(1rem,3vw,1.35rem)/1.15 var(--serif)}
+.rv-future-card strong{font:italic clamp(2.8rem,9vw,4.35rem)/.98 var(--serif);color:inherit;letter-spacing:-.05em}
+.rv-future-card small{font:600 clamp(.64rem,2vw,.78rem)/1.4 var(--display);letter-spacing:.14em;text-transform:uppercase}
+.rv-brain-board{grid-template-columns:repeat(2,minmax(0,1fr))}
+.rv-brain-board>div{aspect-ratio:.86}
+.rv-brain-board .rv-brain-photo img{object-fit:cover;object-position:center}
+@media(max-width:500px){.rv-board--future{aspect-ratio:1.12}}
 </style>
 </head><body>
 <a class="skip" href="#main">К содержанию</a><div class="progress" aria-hidden="true"></div>
@@ -131,14 +150,11 @@
 <blockquote>Важно не только, какие планы удалось реализовать, но и как этот путь изменил меня.</blockquote>
 <figure class="rv-board rv-board--past" aria-label="Коллаж «Вместить 2026»">
  <div class="rv-portrait"><img src="assets/winter-reading.jpg" width="1080" height="1350" alt="Мужчина листает книгу за чашкой кофе" loading="lazy" decoding="async"></div>
- <div class="rv-year rv-year--wine"><span class="rv-dec-stamp" lang="en">December</span><strong>2026</strong><small>За что я себе благодарен или благодарна?</small></div>
- <div class="rv-hands"><img src="assets/winter-writing.webp" width="700" height="700" alt="Мужская рука пишет в блокноте" loading="lazy" decoding="async"></div>
+ <div class="rv-2026"><img src="assets/2026-wine.jpg" width="736" height="920" alt="2026" loading="lazy" decoding="async"></div>
 </figure>
 <dl class="qa past-qa"><div><dt>Что я прожил(а)?</dt><dd>Как я чувствовал(а) себя в разных обстоятельствах 2026 года? Какие состояния и роли запомнились больше всего?</dd></div><div><dt>Что во мне открылось?</dt><dd>Что нового я узнал(а) о себе в этом году? Какие свои стороны начал(а) замечать?</dd></div><div><dt>На что я уже могу опереться?</dt><dd>Какие мои качества стали сильнее? Что стало возможным именно благодаря им?</dd></div><div><dt>Что мне пока не удалось отпустить?</dt><dd>К каким моментам я возвращаюсь? За что всё ещё виню себя? Какие истории повторяются и что они говорят обо мне?</dd></div><div><dt>Чему меня научил этот год?</dt><dd>Что мне помогло справиться и какой опыт я забираю с собой?</dd></div><div><dt>Что я оставляю?</dt><dd>Что во мне уже изменилось? С какой версией себя я прощаюсь?</dd></div></dl>
 <aside class="note"><h4>То, что не купишь в подарок</h4><p>Той маленькой девочке или тому мальчику внутри вас не нужен ещё один подарок вместо внимания. Куда важнее, чтобы их заметили, поблагодарили и сказали: «Я тобой горжусь». Теперь вы тот взрослый, который может подарить себе это время и поддержку.</p></aside>
-<figure class="rv-gratitude" aria-label="Благодарность за пройденный путь">
- <div><img src="assets/lesson.webp" width="736" height="920" alt="«I failed» зачёркнуто, «I learned» обведено" loading="lazy" decoding="async"></div><div><img src="assets/thank-you.jpg" width="600" height="846" alt="Thank you! Красная рукописная надпись" loading="lazy" decoding="async"></div>
-</figure>
+<figure class="rv-gratitude-single" aria-label="Время записать, за что вы себе благодарны"><img src="assets/winter-writing.webp" width="700" height="700" alt="Мужская рука пишет в блокноте" loading="lazy" decoding="async"></figure>
 <p class="closing-line">Есть что забрать с собой: благодарность за прожитое, гордость за себя и спокойствие от того, что отжившее можно оставить в 2026-м.</p>
 </div></article>
 
@@ -149,10 +165,9 @@
 <p>Начните с конечной точки: то, о чём вы мечтаете сегодня, уже стало частью обычной жизни. Представьте своё альтер эго и на минуту отложите вопрос «Как я этого добьюсь?». Сначала посмотрите, <strong>как вы живёте и кем себя ощущаете, когда эта жизнь уже ваша.</strong></p>
 <figure class="rv-board rv-board--future" aria-label="Коллаж «Архитектура 2027 года»">
  <div class="rv-portrait"><img src="assets/future-editorial.jpg" width="736" height="1098" alt="Женщина в светлом свитере за столом" loading="lazy" decoding="async"></div>
- <div class="rv-year"><span class="rv-dec-stamp" lang="en">December</span><strong>2027</strong><small lang="en">A New Era of Me</small></div>
  <div class="rv-hands"><img src="assets/hand-journal.jpg" width="736" height="1308" alt="Женская рука пишет в ежедневнике рядом с чашкой чая" loading="lazy" decoding="async"></div>
 </figure>
-<figure class="rv-becoming"><img src="assets/becoming-her-him.webp" width="720" height="1080" alt="Becoming HER / HIM" loading="lazy" decoding="async"></figure>
+<div class="rv-future-card" lang="en"><span>December</span><strong>2027</strong><small>New Year of Me</small></div>
 <div class="grid-section"><p class="eyebrow">Вопросы к себе</p><h4>Архитектура <i>личности</i></h4><dl class="qa matrix matrix--future"><div><dt>Альтер эго</dt><dd>Чем я через год отличаюсь от себя сейчас? Какую сторону себя больше не скрываю, а показываю людям?</dd></div><div><dt>Зона гениальности</dt><dd>Что у меня получается особенно хорошо? Что меня по-настоящему влечёт и от чего у меня мурашки?</dd></div><div><dt>Внутреннее разрешение</dt><dd>В чём я признаюсь себе? Что наконец разрешаю себе делать или проявлять?</dd></div><div><dt>Внутренняя норма</dt><dd>Что для меня стало нормой? Что больше не нужно себе доказывать?</dd></div><div><dt>Состояние</dt><dd>Какое состояние для меня стало привычным? Как я ощущаю себя в работе и за её пределами?</dd></div><div><dt>Качества</dt><dd>Какие качества помогают мне жить так, как я хочу?</dd></div><div><dt>Навыки</dt><dd>Какие навыки открыли мне путь к этой жизни?</dd></div><div><dt>Убеждения</dt><dd>Во что я верю? На какие убеждения опираюсь, когда принимаю решения?</dd></div><div><dt>Мой день</dt><dd>Как я выгляжу? Из чего складывается день? Кто и что меня окружает?</dd></div><div><dt>Архитектура 2027 года</dt><dd>Какие воспоминания из будущего мне созвучны и вызывают азарт и внутренний трепет? Какие у меня приоритеты? На что я делаю ставку?</dd></div></dl></div>
 </div></article>
 
@@ -164,7 +179,7 @@
 <p>Начните с дельты: разницы между вами сегодня и вами из будущего. Не нужно проходить этот путь по прямой. Иногда ответ про будущее помогает иначе взглянуть на прошлое, а замеченная реакция подсказывает, какой вопрос стоит задать себе заново. Так можно разобраться, что стоит за повторяющимся затруднением, вместо того чтобы просто ставить себе новую цель.</p>
 <aside class="note"><h4>Как пройти этот модуль</h4><p>Начать можно самостоятельно: прочитайте вопросы и запишите, что замечаете. Для более глубокой работы я рекомендую профессиональное сопровождение. Можно принести свои наблюдения психологу, с которым вы уже работаете. Если вопрос поднимает тяжёлые переживания или травматические воспоминания, не нужно разбирать их в одиночку: сделайте паузу и вернитесь к ним со специалистом.</p></aside>
 <figure class="rv-brain-board" id="delta" aria-label="Коллаж «Психическая калибровка»">
- <div><img src="assets/winter-study.jpg" width="720" height="1080" alt="Тихое рабочее место в библиотеке с тёплым светом" loading="lazy" decoding="async"></div>
+ <div><img src="assets/psychology-books.jpg" width="736" height="920" alt="Книжная полка с вывеской Psychology" loading="lazy" decoding="async"></div>
  <div class="rv-brain-photo"><img src="assets/psychology-illustration.jpg" width="1200" height="1200" alt="Рисунок мозга и надпись Psychology" loading="lazy" decoding="async"></div>
  <figcaption class="rv-delta-caption">Дельта · Цена перемен · Приоритеты · Внутренние барьеры</figcaption>
 </figure>
