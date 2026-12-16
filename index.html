@@ -14,17 +14,51 @@
  .matrix.matrix--future>div:nth-child(n){border-right:0}
  .matrix.matrix--future>div:nth-child(odd){border-right:1px solid var(--line)}
 }
+.hero.rv-hero{background:#291c17}
+.hero.rv-hero .spread-photo{object-position:center 55%;filter:brightness(.91) saturate(.9)}
+.hero.rv-hero::after{background:linear-gradient(180deg,#1d120d55,#26181048 34%,#2215117a 68%,#180e0aaa)}
+.rv-prep-title{font-size:clamp(1.63rem,7.15vw,4.35rem);text-wrap:initial}
+.rv-prep-title i{display:block;white-space:nowrap}
+.rv-december{width:min(100%,395px);margin-inline:auto}
+.rv-december img{width:100%;height:auto;display:block}
+.rv-board,.rv-brain-board{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:clamp(5px,1.45vw,12px);margin:clamp(26px,5vw,47px) auto}
+.rv-board{grid-template-rows:1fr 1fr;aspect-ratio:1.26}
+.rv-board>div,.rv-brain-board>div,.rv-gratitude>div{min-width:0;min-height:0;overflow:hidden;background:#eaddcc}
+.rv-board img,.rv-crop,.rv-brain-board img,.rv-gratitude img{height:100%;width:100%;display:block;object-fit:cover}
+.rv-board .rv-portrait{grid-row:1/3}
+.rv-board .rv-portrait img{object-position:56% center}
+.rv-hands img{object-position:50% 57%}
+.rv-board .rv-year,.rv-brain-board .rv-brain-card{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:clamp(7px,2.1vw,22px);background:#eee1d4;color:#642b2c}
+.rv-board--future .rv-year{background:#561922;color:#fff4e7}
+.rv-year>span,.rv-brain-card>span{font:700 clamp(.59rem,1.5vw,.875rem)/1.35 var(--display);letter-spacing:.115em;text-transform:uppercase}
+.rv-year>strong{font:italic clamp(2.2rem,8vw,5.2rem)/1.04 var(--serif);color:inherit;margin:.11em 0;letter-spacing:-.05em}
+.rv-year>small,.rv-brain-card>small{font:italic clamp(.71rem,2.05vw,1.17rem)/1.32 var(--serif)}
+.rv-gratitude{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(5px,1.45vw,12px);margin:clamp(20px,4vw,36px) 0}
+.rv-gratitude>div{aspect-ratio:1.16;background:#fff}
+.rv-gratitude img{object-fit:contain}
+.rv-brain-board>div{aspect-ratio:.96}
+.rv-brain-card svg{display:block;width:min(95%,200px);max-height:62%;margin:.22rem 0}
+.rv-project-title{font-size:clamp(2.34rem,6.1vw,4.7rem);text-wrap:balance}
+.rv-project-sub{display:inline-block;border:1px solid #a48a80;color:var(--wine);padding:.45rem .8rem;font-size:clamp(.875rem,2vw,1.06rem);line-height:1.45;margin:1.05rem 0 0}
+.rv-group{margin:clamp(20px,4vw,36px) 0}
+.rv-group img{display:block;width:100%;height:auto;aspect-ratio:1.48;object-fit:cover;object-position:center 75%}
+.rv-group figcaption{font-size:.83rem;color:var(--muted);margin-top:.45rem}
+@media(max-width:500px){
+ .rv-board{aspect-ratio:1}
+ .rv-brain-board>div{aspect-ratio:.81}
+ .rv-group img{aspect-ratio:1.14;object-position:center 75%}
+}
 </style>
 </head><body>
 <a class="skip" href="#main">К содержанию</a><div class="progress" aria-hidden="true"></div>
 <header id="top" class="sitebar"><div class="bar-inner">
 <a class="brand" href="#top">МАРИЯ МАКСИМОВА</a>
-<nav aria-label="Разделы"><a href="#dates">Три свидания</a><a href="#how">Как подготовиться</a><a href="#live">Живые встречи</a></nav>
+<nav aria-label="Разделы"><a href="#dates">Три свидания</a><a href="#how">Подготовка</a><a href="#live">Живые встречи</a></nav>
 <span class="date-tag">2026 / 2027</span>
 </div></header>
 <main id="main">
-<section class="spread hero" aria-labelledby="title">
-<img class="spread-photo" src="assets/cover.webp" width="653" height="824" alt="" fetchpriority="high">
+<section class="spread hero rv-hero" aria-labelledby="title">
+<img class="spread-photo" src="assets/winter-tree.jpg" width="736" height="990" alt="" fetchpriority="high">
 <div class="spread-copy">
 <p class="eyebrow">Авторская практика Марии Максимовой</p>
 <h1 id="title" lang="en">Date With Yourself</h1>
@@ -37,7 +71,7 @@
 <p class="lead">В конце года мы обычно спрашиваем себя: «Что получилось?» Ставим галочки, вспоминаем события и пишем очередной список целей. А до вопроса «Кто я сейчас и чего хочу именно я?» часто так и не доходим.</p>
 <p>Мы годами пытаемся изменить цифры, ситуации и обстоятельства. Но за многими результатами стоят привычные способы думать, выбирать и действовать. Прежде чем планировать следующий год, важно сонастроиться с собой: понять, что для вас уже изменилось, чего вам сейчас хочется и на что вы готовы опереться.</p>
 <p><strong>Date With Yourself</strong> — глубокая психологическая практика, которая помогает переместить фокус в себя и заложить крепкий фундамент 2027 года.</p>
-<figure class="photo-inline manifesto-photo"><img class="" src="assets/light.webp" width="735" height="992" alt="Луч света в темноте" loading="lazy" decoding="async"></figure>
+<figure class="photo-inline rv-december"><img src="assets/december-card.jpg" width="736" height="736" alt="December" loading="lazy" decoding="async"></figure>
 <div class="reasons-section"><p class="eyebrow">Перед тем как планировать</p><h2>Почему цели <i>не реализуются?</i></h2><ol class="reasons">
       <li><div><h3>Цель больше вам не созвучна</h3><p>Когда-то вы этого хотели, но с тех пор изменились. Цель осталась в списке по привычке.</p></div></li>
       <li><div><h3>Часть вас всё ещё в прошлом</h3><p>Что-то важное осталось незавершённым, и к этому по-прежнему возвращается ваше внимание.</p></div></li>
@@ -55,7 +89,7 @@
 
 <section class="section how" id="how">
  <div class="frame two">
-  <div><p class="eyebrow">Самостоятельная практика</p><h2>Как подготовиться <i>к свиданию с собой?</i></h2></div>
+  <div><p class="eyebrow">Самостоятельная практика</p><h2 class="rv-prep-title">Подготовка <i>к свиданию с собой</i></h2></div>
   <div>
    <p><strong>Отнеситесь к нему не как к «очередной задаче», которую «я должен(-а) решить».</strong></p>
    <p>Представьте, что вы буквально идёте на свидание с самым важным для вас человеком. На этот раз не нужно никуда спешить, переключаться на других людей или дела, довольствоваться привычным «всё нормально». Создайте пространство, чтобы по-настоящему услышать себя.</p>
@@ -77,15 +111,16 @@
 <p class="eyebrow">Практика 01</p><h3>Аудит <i>личности</i></h3>
 <p>Откройте фотоплёнку и пройдитесь по 2026 году. Вспомните, что происходило в кадре и за ним. Вместо привычного «Какие события были главными?» спросите: <strong>«Что я прожил(а) в 2026-м и как этот опыт меня изменил?»</strong></p>
 <blockquote>Важно не только, какие планы удалось реализовать, но и как этот путь изменил меня.</blockquote>
-<figure class="picture-map"><img class="map-photo" src="assets/sunset-silhouettes.jpg" width="736" height="981" style="object-position:50% 63%" alt="" loading="lazy" decoding="async">
-  <svg class="rays" viewBox="0 0 1000 600" preserveAspectRatio="none" aria-hidden="true">
-   <defs><marker id="arrow-0" markerHeight="7" markerWidth="7" refX="8" refY="5" orient="auto" viewBox="0 0 10 10"><path d="M1 1L8 5L1 9" fill="none" stroke="#fff4e8" stroke-width="1.3"/></marker></defs>
-   <g stroke="#fff4e8" stroke-width="1.1" fill="none" marker-end="url(#arrow-0)"><path d="M436 272L262 158"/><path d="M564 272L738 158"/><path d="M436 328L262 442"/><path d="M564 328L738 442"/></g>
-  </svg><figcaption>Я в 2026</figcaption><ul><li class="map-node node-1">Состояния и роли</li><li class="map-node node-2">Что во мне открылось</li><li class="map-node node-3">Что я укрепила</li><li class="map-node node-4">С чем попрощалась</li></ul>
- </figure>
+<figure class="rv-board rv-board--past" aria-label="Коллаж «Вместить 2026»">
+ <div class="rv-portrait"><img src="assets/winter-reading.jpg" width="1080" height="1350" alt="Мужчина листает книгу за чашкой кофе" loading="lazy" decoding="async"></div>
+ <div class="rv-year"><span>Вместить пройденный путь</span><strong>2026</strong><small>За что я себе благодарен или благодарна?</small></div>
+ <div class="rv-hands"><img src="assets/winter-writing.webp" width="700" height="700" alt="Мужская рука пишет в блокноте" loading="lazy" decoding="async"></div>
+</figure>
 <dl class="qa past-qa"><div><dt>Что я прожил(а)?</dt><dd>Как я чувствовал(а) себя в разных обстоятельствах 2026 года? Какие состояния и роли запомнились больше всего?</dd></div><div><dt>Что во мне открылось?</dt><dd>Что нового я узнал(а) о себе в этом году? Какие свои стороны начал(а) замечать?</dd></div><div><dt>На что я уже могу опереться?</dt><dd>Какие мои качества стали сильнее? Что стало возможным именно благодаря им?</dd></div><div><dt>Что мне пока не удалось отпустить?</dt><dd>К каким моментам я возвращаюсь? За что всё ещё виню себя? Какие истории повторяются и что они говорят обо мне?</dd></div><div><dt>Чему меня научил этот год?</dt><dd>Что мне помогло справиться и какой опыт я забираю с собой?</dd></div><div><dt>Что я оставляю?</dt><dd>Что во мне уже изменилось? С какой версией себя я прощаюсь?</dd></div></dl>
 <aside class="note"><h4>То, что не купишь в подарок</h4><p>Той маленькой девочке или тому мальчику внутри вас не нужен ещё один подарок вместо внимания. Куда важнее, чтобы их заметили, поблагодарили и сказали: «Я тобой горжусь». Теперь вы тот взрослый, который может подарить себе это время и поддержку.</p></aside>
-<figure class="photo-inline note-photo"><img class="" src="assets/lesson.webp" width="736" height="920" alt="«I failed» зачёркнуто, «I learned» обведено" loading="lazy" decoding="async"></figure>
+<figure class="rv-gratitude" aria-label="Благодарность за пройденный путь">
+ <div><img src="assets/lesson.webp" width="736" height="920" alt="«I failed» зачёркнуто, «I learned» обведено" loading="lazy" decoding="async"></div><div><img src="assets/thank-you.jpg" width="600" height="846" alt="Thank you! Красная рукописная надпись" loading="lazy" decoding="async"></div>
+</figure>
 <p class="closing-line">Есть что забрать с собой: благодарность за прожитое, гордость за себя и спокойствие от того, что отжившее можно оставить в 2026-м.</p>
 </div></article>
 
@@ -94,12 +129,11 @@
 <div class="reading section">
 <p class="eyebrow">Практика 02</p><h3>Представьте <i>себя через год</i></h3>
 <p>Начните с конечной точки: то, о чём вы мечтаете сегодня, уже стало частью обычной жизни. Представьте своё альтер эго и на минуту отложите вопрос «Как я этого добьюсь?». Сначала посмотрите, <strong>как вы живёте и кем себя ощущаете, когда эта жизнь уже ваша.</strong></p>
-<figure class="picture-map"><img class="map-photo" src="assets/luminous-silhouettes.jpg" width="1115" height="1342" style="object-position:50% 69%" alt="" loading="lazy" decoding="async">
-  <svg class="rays" viewBox="0 0 1000 600" preserveAspectRatio="none" aria-hidden="true">
-   <defs><marker id="arrow-1" markerHeight="7" markerWidth="7" refX="8" refY="5" orient="auto" viewBox="0 0 10 10"><path d="M1 1L8 5L1 9" fill="none" stroke="#fff4e8" stroke-width="1.3"/></marker></defs>
-   <g stroke="#fff4e8" stroke-width="1.1" fill="none" marker-end="url(#arrow-1)"><path d="M436 272L262 158"/><path d="M564 272L738 158"/><path d="M436 328L262 442"/><path d="M564 328L738 442"/></g>
-  </svg><figcaption>Я через год</figcaption><ul><li class="map-node node-1">Качества, навыки</li><li class="map-node node-2">Состояние, энергия</li><li class="map-node node-3">Альтер-эго,<br>субличности, роли</li><li class="map-node node-4">Убеждения,<br>установки, норма</li></ul>
- </figure>
+<figure class="rv-board rv-board--future" aria-label="Коллаж «Архитектура 2027 года»">
+ <div class="rv-portrait"><svg class="rv-crop" viewBox="22 18 481 635" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Женщина в светлом свитере за столом"><image href="assets/editorial-references.jpg" width="897" height="1280"/></svg></div>
+ <div class="rv-year"><span>Архитектура года</span><strong>2027</strong><small lang="en">A New Era of Me</small></div>
+ <div class="rv-hands"><svg class="rv-crop" viewBox="525 22 346 629" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Женская рука пишет в ежедневнике"><image href="assets/editorial-references.jpg" width="897" height="1280"/></svg></div>
+</figure>
 <div class="grid-section"><p class="eyebrow">Вопросы к себе</p><h4>Архитектура <i>личности</i></h4><dl class="qa matrix matrix--future"><div><dt>Альтер эго</dt><dd>Чем я через год отличаюсь от себя сейчас? Какую сторону себя больше не скрываю, а показываю людям?</dd></div><div><dt>Зона гениальности</dt><dd>Что у меня получается особенно хорошо? Что меня по-настоящему влечёт и от чего у меня мурашки?</dd></div><div><dt>Внутреннее разрешение</dt><dd>В чём я признаюсь себе? Что наконец разрешаю себе делать или проявлять?</dd></div><div><dt>Внутренняя норма</dt><dd>Что для меня стало нормой? Что больше не нужно себе доказывать?</dd></div><div><dt>Состояние</dt><dd>Какое состояние для меня стало привычным? Как я ощущаю себя в работе и за её пределами?</dd></div><div><dt>Качества</dt><dd>Какие качества помогают мне жить так, как я хочу?</dd></div><div><dt>Навыки</dt><dd>Какие навыки открыли мне путь к этой жизни?</dd></div><div><dt>Убеждения</dt><dd>Во что я верю? На какие убеждения опираюсь, когда принимаю решения?</dd></div><div><dt>Мой день</dt><dd>Как я выгляжу? Из чего складывается день? Кто и что меня окружает?</dd></div><div><dt>Архитектура 2027 года</dt><dd>Какие воспоминания из будущего мне созвучны и вызывают азарт и внутренний трепет? Какие у меня приоритеты? На что я делаю ставку?</dd></div></dl></div>
 </div></article>
 
@@ -110,12 +144,19 @@
 <p>Первые два свидания помогают вместить пройденный путь и увидеть, куда вы хотите двигаться. Но даже когда направление ясно, можно снова оказаться на прежнем месте. На третьем свидании мы смотрим, <strong>что именно сдерживает вас сейчас</strong>: какие реакции повторяются и что для вас поставлено на карту, если перемены действительно произойдут.</p>
 <p>Начните с дельты: разницы между вами сегодня и вами из будущего. Не нужно проходить этот путь по прямой. Иногда ответ про будущее помогает иначе взглянуть на прошлое, а замеченная реакция подсказывает, какой вопрос стоит задать себе заново. Так можно разобраться, что стоит за повторяющимся затруднением, вместо того чтобы просто ставить себе новую цель.</p>
 <aside class="note"><h4>Как пройти этот модуль</h4><p>Начать можно самостоятельно: прочитайте вопросы и запишите, что замечаете. Для более глубокой работы я рекомендую профессиональное сопровождение. Можно принести свои наблюдения психологу, с которым вы уже работаете. Если вопрос поднимает тяжёлые переживания или травматические воспоминания, не нужно разбирать их в одиночку: сделайте паузу и вернитесь к ним со специалистом.</p></aside>
-<figure class="picture-map" id="delta"><img class="map-photo" src="assets/pause.webp" width="676" height="1200" alt="" loading="lazy" decoding="async">
-  <svg class="rays" viewBox="0 0 1000 600" preserveAspectRatio="none" aria-hidden="true">
-   <defs><marker id="arrow-2" markerHeight="7" markerWidth="7" refX="8" refY="5" orient="auto" viewBox="0 0 10 10"><path d="M1 1L8 5L1 9" fill="none" stroke="#fff4e8" stroke-width="1.3"/></marker></defs>
-   <g stroke="#fff4e8" stroke-width="1.1" fill="none" marker-end="url(#arrow-2)"><path d="M436 272L262 158"/><path d="M564 272L738 158"/><path d="M436 328L262 442"/><path d="M564 328L738 442"/></g>
-  </svg><figcaption>Я сегодня</figcaption><ul><li class="map-node node-1">Дельта</li><li class="map-node node-2">Цена перемен</li><li class="map-node node-3">Приоритеты</li><li class="map-node node-4">Внутренние барьеры</li></ul>
- </figure>
+<figure class="rv-brain-board" id="delta" aria-label="Коллаж «Психическая калибровка»">
+ <div><img src="assets/winter-study.jpg" width="720" height="1080" alt="Тихое рабочее место в библиотеке с тёплым светом" loading="lazy" decoding="async"></div>
+ <div class="rv-brain-card">
+  <span>Психическая калибровка</span>
+  <svg viewBox="0 0 200 155" role="img" aria-label="Линейная иллюстрация мозга и связей" fill="none" stroke="currentColor">
+   <path opacity=".23" d="M25 35H175M25 75H175M25 115H175M52 15V138M100 15V138M148 15V138" stroke-width=".7"/>
+   <path d="M98 124c-10 12-29 12-38-1-15 1-27-10-25-24-11-8-13-24-3-34-4-12 5-24 16-27 4-15 21-20 33-15 9-6 15-1 19 5 5-6 11-11 20-5 12-5 29 0 33 15 11 3 20 15 16 27 10 10 8 26-3 34 2 14-10 25-25 24-9 13-28 13-38 1V29" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+   <path d="M48 38c10 2 17 10 18 20M32 65c10-3 18-1 24 6M35 99c10 0 18-7 21-16M60 123c-2-8 3-15 12-17m27-45c-10-5-17-1-19 9 2 9-1 14-9 18m30-30c10-9 20-5 24 3m28-23c-10 2-17 10-18 20m34 7c-10-3-18-1-24 6m21 28c-10 0-18-7-21-16m-4 40c2-8-3-15-12-17m-28-15c8 7 19 5 23-3" stroke-width="1.55" stroke-linecap="round"/>
+   <g fill="#f3e7d9" stroke-width="1.6"><circle cx="66" cy="58" r="3"/><circle cx="71" cy="88" r="3"/><circle cx="125" cy="61" r="3"/><circle cx="129" cy="106" r="3"/><circle cx="145" cy="83" r="3"/></g>
+  </svg>
+  <small>Дельта · Цена перемен<br>Приоритеты · Внутренние барьеры</small>
+ </div>
+</figure>
 <dl class="qa present-qa">
  <div><dt>Дельта</dt><dd>Чем я отличаюсь от себя из будущего? Сравните качества и навыки, состояние и уровень энергии, роли и стороны личности, которые вы проявляете. Какие убеждения, установки и представления о норме отличаются? Какими привычными психическими стратегиями я пользуюсь сегодня, а как действую в своей будущей версии?</dd></div>
  <div><dt>Цена перемен</dt><dd>Что мне страшно потерять? Какую цену я боюсь заплатить за результат, который для меня важен?</dd></div>
@@ -133,8 +174,9 @@
 
 <section class="sales" id="live">
 <div class="reading section">
-<p class="eyebrow">Новогодний проект Марии Максимовой</p>
-<h2>Три живые встречи <i>в сопровождении профессионала</i></h2>
+<h2 class="rv-project-title">Новогодний проект <i>Марии Максимовой</i></h2>
+<p class="rv-project-sub">Три живые встречи в сопровождении профессионала</p>
+<figure class="rv-group"><img src="assets/winter-gathering.jpg" width="1200" height="1500" alt="Мужчины и женщины за общим столом в уютной комнате" loading="lazy" decoding="async"><figcaption>Атмосфера проекта</figcaption></figure>
 <p>Вот уже <strong>7 год у меня есть любимая новогодняя традиция</strong>: в декабре и январе я провожу для вас зимние стратсессии. Это глубокие свидания с собой, на которые в обычной жизни так редко удаётся выделить время.</p>
 <p>Этот год мог быть разным, и каким бы он ни был, вы достойны завершить его с поддержкой. <em>Проходить этот путь вместе — легче, бережнее, глубже.</em></p>
 <p><strong>Я беру на себя организацию</strong> и продумываю каждый этап практики. Вам останется выделить пару часов только для себя, налить любимый напиток и присоединиться онлайн или посмотреть запись.</p>
